@@ -2,7 +2,7 @@
 
 I'm Sheikh Mehraan, a developer from Kashmir. Most of my time goes into MediaTek bootloaders, custom recoveries, ROM porting, Android kernels, and flashing tools, mainly for the Infinix GT 20 Pro (X6871 / MT6895).
 
-## Public repos
+## My Projects 
 
 ### Bootloader, kernel, recovery, and ROM porting
 - [HOS-3-Fixes-X6871](https://github.com/sheikhmehraann/HOS-3-Fixes-X6871) - HyperOS 3 (Android 16) porting fixes for Infinix GT 20 Pro (X6871): native ARM64 AIDL HAL bridges, 14-bit backlight and 144Hz patches, optical FOD, Dolby/DTS audio, 45W bypass charging, SELinux Enforcing policy, ART profiles, and DNA staging scripts.
